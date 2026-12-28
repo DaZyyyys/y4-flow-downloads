@@ -3,10 +3,10 @@ Official Y4 Flow Windows download packages. Distribution only; application sourc
  
 ## Download / Herunterladen
 
-[**Y4 Flow 0.6.13 Beta - Windows x64 Installer (EXE)**](https://github.com/DaZyyyys/y4-flow-downloads/releases/download/v0.6.13-beta.1/Y4-Flow-Setup.exe)
+[**Y4 Flow 0.6.14 Beta - Windows x64 Installer (EXE)**](https://github.com/DaZyyyys/y4-flow-downloads/releases/download/v0.6.14-beta.1/Y4-Flow-Setup.exe)
 
-Build 13 - 73.7 MB - includes the Microsoft .NET Desktop Runtime 10.0.16. Download without an account; an invited beta account is required to use Flow. The installer is not Authenticode-signed; do not bypass Windows security warnings.
+Build 14 - 73.7 MB - includes the Microsoft .NET Desktop Runtime 10.0.16. Download without an account; an invited beta account is required to use Flow. The installer is not Authenticode-signed; do not bypass Windows security warnings.
 
-SHA-256: 9C672954CFD1F7F3F279EA63B7670F4B6000DBDFF3DBF945D8043A19136E2F2B
+SHA-256: EA92BA2429A4562B4A6CA6D1F0959D5F4C295553685445059B4FABB03F2C2307
 
 [Previous releases / Frühere Versionen](https://github.com/DaZyyyys/y4-flow-downloads/releases)
