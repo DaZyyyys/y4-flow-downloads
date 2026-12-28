@@ -3,6 +3,8 @@ Official Y4 Flow Windows download packages. Distribution only; application sourc
  
 ## Download / Herunterladen
 
+**Latest signed app update: Build 17 (0.6.17).** The Build 16 installer includes the new startup launcher and automatically installs Build 17 on launch.
+
 Updates: the new Windows launcher shows startup progress and checks the signed client feed before login. Existing users need the installer once to replace the launcher.
 
 [**Y4 Flow 0.6.16 Beta - Windows x64 Installer (EXE)**](https://github.com/DaZyyyys/y4-flow-downloads/releases/download/v0.6.16-beta.1/Y4-Flow-Setup.exe)
